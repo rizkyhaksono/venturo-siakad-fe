@@ -102,7 +102,7 @@ VENTURO-VUE-TAILWIND-MATERIAL-SKELETON
 ├── index.html
 ├── package.json
 ├── tailwind.config.js
-├── vite.config.js
+├── vite.config.mjs
 └── README.md
 ```
 
